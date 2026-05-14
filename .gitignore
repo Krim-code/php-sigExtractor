@@ -1,0 +1,36 @@
+# Runtime storage
+/storage/input/*
+/storage/output/*
+!/storage/input/.gitkeep
+!/storage/output/.gitkeep
+
+# Composer deps
+/vendor/
+composer.phar
+composer.zip
+
+# Env
+.env
+.env.*
+
+# Logs/cache
+*.log
+/cache/
+/tmp/
+/.temp/
+
+# Extracted artifacts
+*.p7s
+*.pem
+*.bin
+
+# Uploaded PDFs
+*.pdf
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

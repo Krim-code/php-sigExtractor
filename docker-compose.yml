@@ -1,0 +1,12 @@
+services:
+  pdf-signature-extractor:
+    build: .
+    container_name: pdf-signature-extractor
+    ports:
+      - "8088:8080"
+    volumes:
+      - ./storage:/app/storage
+      - ./public:/app/public
+      - ./src:/app/src
+    working_dir: /app
+    command: php -S 0.0.0.0:8080 -t public

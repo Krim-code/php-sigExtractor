@@ -1,0 +1,13 @@
+{
+  "name": "ri/pdf-signature-extractor",
+  "description": "Extract CMS/PKCS7 signatures from signed PDF files",
+  "type": "project",
+  "require": {
+    "smalot/pdfparser": "^2.11"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

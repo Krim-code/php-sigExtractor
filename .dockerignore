@@ -1,0 +1,42 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE / editors
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# Docker junk
+docker-compose.override.yml
+
+# Runtime storage
+storage/input/*
+storage/output/*
+!storage/input/.gitkeep
+!storage/output/.gitkeep
+
+# PHP deps/vendor if вдруг есть локально
+vendor/
+
+# Logs/cache
+*.log
+cache/
+tmp/
+.temp/
+.env
+.env.*
+!.env.example
+
+# OS trash
+Thumbs.db
+desktop.ini
+
+# Test/debug files
+*.p7s
+*.pem
+*.bin
+*.pdf
